@@ -1,4 +1,4 @@
-var name="shameema";
+/*var name="shameema";
 console.log(name);
 name="lulu";
 console.log(name);
@@ -10,8 +10,8 @@ console.log(name1);
 name1="jeeva";
 console.log(name1);
 /*let age1=28;
-let age1=30
 console.log(age1);*/
 const name2="neena";
-const name2="piya";
 console.log(name2);
+var name4="vishnu";
+console.log(name4);*/
